@@ -16,5 +16,6 @@ COPY --chown=quarkus:quarkus target/quarkus-app/quarkus/ ./quarkus/
 EXPOSE 8080
 USER quarkus
 
-ENV JAVA_OPTS="-Dquarkus.http.host=0.0.0.0 -Djava.util.logging.manager=org.jboss.logmanag>
+ENV JAVA_OPTS="-Dquarkus.http.host=0.0.0.0 \
+-Djava.util.logging.manager=org.jboss.logmanager.LogManager"
 ENTRYPOINT ["sh", "-c", "exec java $JAVA_OPTS -jar /deployments/quarkus-run.jar"]
