@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: order-api
-  namespace: gke-kafka-mvp
+  namespace: dev
 spec:
   type: LoadBalancer
   selector:
